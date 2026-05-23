@@ -78,15 +78,15 @@ def delete_expense(expense_list):
     del expense_list[del_index]
     save_expenses(expense_list)
 
-    
-
+# Prints total spending grouped by category
 def print_category(category_list):
     for category, amount in category_list.items():
         print(f'Category {category}, total - {amount:.2f} czk')
-
+        
+# Load saved expenses when the program starts
 expenses = load_expenses()
 
-
+# Main program menu
 while True:
     print()
     print("1 - Add expense\n"
