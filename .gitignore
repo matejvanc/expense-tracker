@@ -1,0 +1,4 @@
+*.code-workspace
+.venv/
+expenses.json
+__pycache__/
